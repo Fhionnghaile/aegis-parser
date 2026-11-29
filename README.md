@@ -1,5 +1,7 @@
 # Aegis Parser (C)
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/aegis-parser/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/aegis-parser)
+
 <!-- at-a-glance -->
 > **A high-speed log parser in C — the hot path that normalises raw lines before anything else sees them.**  
 > **Result:** 129 test checks pass under AddressSanitizer + UBSan; built with `-Wall -Wextra`.  
